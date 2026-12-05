@@ -1,0 +1,18 @@
+# local state, sessions and secrets never leave this machine
+.venv/
+data/
+logs/
+.env
+wa/node_modules/
+wa/.wwebjs_auth/
+wa/.wwebjs_cache/
+__pycache__/
+*.pyc
+*.bak
+
+# personal account lists, only the example ships
+targets*.txt
+!targets.example.txt
+
+# mass-follow helper, kept off the public repo
+follow.py
