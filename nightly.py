@@ -626,7 +626,7 @@ def save_poster(shortcode, url):
 def wa_push(items, sheet_url):
     """Build the WhatsApp queue: poster first, then a short text, per lead."""
     queue = []
-    for i in items[:10]:
+    for i in items[:25]:
         title = headline(i["caption"])
         queue.append({"shortcode": i["shortcode"], "img": i.get("img", ""),
                       "file": save_poster(i["shortcode"], i.get("img", "")),
@@ -845,7 +845,7 @@ def main():
     ap.add_argument("--minutes", type=int, default=None)
     ap.add_argument("--pages", type=int, default=None, help="halaman maksimum untuk run ini")
     ap.add_argument("--no-email", action="store_true", help="jangan kirim email")
-    ap.add_argument("--wa-limit", type=int, default=8, help="maksimum lead ke WhatsApp")
+    ap.add_argument("--wa-limit", type=int, default=25, help="maksimum lead ke WhatsApp")
     a = ap.parse_args()
 
     if not a.now:

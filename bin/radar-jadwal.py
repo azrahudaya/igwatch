@@ -27,9 +27,9 @@ DELAY_MIN = (1, 18)  # minutes added to the planned minute before the crawl star
 SUNDAY = 6           # Sunday night becomes the deeper weekly run
 
 FLAGS = {
-    "siang": ["--now", "--minutes", "18", "--pages", "20", "--no-email", "--wa-limit", "3"],
-    "malam": ["--now", "--wa-limit", "5"],
-    "mingguan": ["--now", "--minutes", "45", "--pages", "55"],
+    "siang": ["--now", "--minutes", "18", "--pages", "20", "--no-email", "--wa-limit", "12"],
+    "malam": ["--now", "--wa-limit", "25"],
+    "mingguan": ["--now", "--minutes", "45", "--pages", "55", "--wa-limit", "25"],
 }
 
 

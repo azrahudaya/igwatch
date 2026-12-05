@@ -73,7 +73,7 @@ node wa_group.js --number 628xxxx --name "Information"   # join/lock the target 
 ## run
 
 ```bash
-bin/run-radar.sh --now --minutes 18 --pages 20 --no-email --wa-limit 3
+bin/run-radar.sh --now --minutes 18 --pages 20 --no-email --wa-limit 12
 .venv/bin/python nightly.py --now --dry-run --minutes 2    # no sheet, no email, no WhatsApp
 bin/radar-jadwal.py status                                 # today slots, delay, running state
 bin/radar-jadwal.py tick                                   # what cron calls every minute
@@ -93,6 +93,7 @@ Cron does not need fixed hours. `bin/radar-jadwal.py tick` runs every minute and
 | extra delay before start | 1 to 18 minutes, drawn again on every boot |
 | slot missed while the laptop was off | still runs within 6 hours, with a fresh delay |
 | pages per run | 20 (day), 55 (night), 180 per day hard cap |
+| leads per run | up to 25, sent one by one with 25 to 80 second gaps |
 | pause between accounts | 4 to 14 seconds |
 | long pause | 1 or 2 per run, 2 to 7 minutes |
 | accounts visited per run | random 60 to 85 percent of the list |
