@@ -1,0 +1,11 @@
+# one target per line, user:<handle> or tag:<hashtag>
+user:infolomba
+user:infolombait
+user:ikutlomba
+user:lombainfografis
+user:infobeasiswa.official
+user:lokerwfh.id
+user:brain.internship
+user:magangupdate
+user:kompetisidesain
+tag:lomba
